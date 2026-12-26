@@ -1,0 +1,1126 @@
+{
+  "version": 1,
+  "exported": "2026-12-24T12:38:52.178Z",
+  "formats": [
+    {
+      "slug": "issue-focus",
+      "title": "Issue Focus",
+      "icon": "issue-focus",
+      "tagline": "In-depth thematic coverage"
+    },
+    {
+      "slug": "case-studies",
+      "title": "Case Studies",
+      "icon": "case-studies",
+      "tagline": "Scientific evidence in practice"
+    },
+    {
+      "slug": "lab-spotlight",
+      "title": "Lab Spotlight",
+      "icon": "lab-spotlight",
+      "tagline": "Inside cosmetic research"
+    },
+    {
+      "slug": "commentary",
+      "title": "Commentary",
+      "icon": "commentary",
+      "tagline": "Expert perspectives"
+    }
+  ],
+  "disciplines": [
+    {
+      "slug": "methods-validation",
+      "number": 1,
+      "title": "Methods & Validation",
+      "icon": "methods-validation",
+      "tagline": "The foundations of reliable evidence.",
+      "scope": "Scientific evidence depends on the quality of the methods used to generate it. This editorial area examines research methodologies, experimental design, analytical procedures and method validation in cosmetic product assessment. We explore the reliability, reproducibility and limitations of testing methods, with particular attention to the interpretation of results."
+    },
+    {
+      "slug": "efficacy-claims",
+      "number": 2,
+      "title": "Efficacy & Claims",
+      "icon": "efficacy-claims",
+      "tagline": "From measured effect to responsible claim.",
+      "scope": "A cosmetic claim is a conclusion drawn from evidence. This editorial area examines clinical, instrumental and consumer studies, the selection of endpoints and the statistical interpretation of results. We explore how efficacy data can support accurate, proportionate and defensible product claims."
+    },
+    {
+      "slug": "microbiology-preservation",
+      "number": 3,
+      "title": "Microbiology & Preservation",
+      "icon": "microbiology-preservation",
+      "tagline": "Protecting products, interpreting results.",
+      "scope": "Microbiological quality is fundamental to product safety. This editorial area examines preservative efficacy testing, microbiological limits, contamination control and emerging research on the skin microbiome. We explore what standardised tests demonstrate and where expert interpretation is required."
+    },
+    {
+      "slug": "safety-regulatory-affairs",
+      "number": 4,
+      "title": "Safety & Regulatory Affairs",
+      "icon": "safety-regulatory",
+      "tagline": "Evidence for safe products and market access.",
+      "scope": "Product safety rests on documented evidence and sound risk assessment. This editorial area examines toxicological data, safety assessment, new approach methodologies and regulatory frameworks across the EU, UK and international markets. We explore how scientific evidence supports compliance and responsible decisions."
+    },
+    {
+      "slug": "formulation-ingredients",
+      "number": 5,
+      "title": "Formulation & Ingredients",
+      "icon": "formulation-ingredients",
+      "tagline": "Where innovation becomes a product.",
+      "scope": "New ingredients and formulation technologies drive product innovation. This editorial area examines raw material quality, active ingredients, delivery systems and biotechnology. We explore how ingredient performance is demonstrated in the finished formula, and what evidence distinguishes genuine innovation."
+    },
+    {
+      "slug": "stability-packaging",
+      "number": 6,
+      "title": "Stability & Packaging",
+      "icon": "stability-packaging",
+      "tagline": "Product integrity over time.",
+      "scope": "A product must perform throughout its shelf life and in its final packaging. This editorial area examines stability programmes, packaging compatibility, material selection and the environmental evidence behind packaging decisions. We explore how risk-based testing supports product integrity."
+    },
+    {
+      "slug": "digital-ai-testing",
+      "number": 7,
+      "title": "Digital & AI in Testing",
+      "icon": "digital-ai-testing",
+      "tagline": "Data, automation and new analytical tools.",
+      "scope": "Digital technologies are changing how evidence is generated and managed. This editorial area examines laboratory automation, LIMS, data integrity, in-silico models and AI-supported analysis. We explore their potential, their validation and the questions they raise for scientific reliability."
+    },
+    {
+      "slug": "skin-hair-scalp-science",
+      "number": 8,
+      "title": "Skin, Hair & Scalp Science",
+      "icon": "skin-hair-scalp",
+      "tagline": "Understanding the biology behind performance.",
+      "scope": "Cosmetic performance depends on the biology of skin, hair and scalp. This editorial area examines skin barrier function, the microbiome, hair and scalp research, sensory science and new study models. We explore how biological understanding informs product development and testing."
+    }
+  ],
+  "issues": [
+    {
+      "id": "01",
+      "year": "2027",
+      "quarter": "Q2",
+      "cover": {
+        "variant": "dark",
+        "number": "Nº 01",
+        "kicker": "Science / Innovation",
+        "title": "Evidence of innovation",
+        "text": "How scientific discoveries, testing and validation translate into distinctive cosmetic products and measurable performance.",
+        "date": "Q2 2027",
+        "tags": "Testing · Methods · Claims"
+      },
+      "title": "The Evidence of *Innovation*",
+      "cardTitle": "The Evidence of Innovation",
+      "status": "In development",
+      "caption": "Inaugural edition · June 2027",
+      "text": "How scientific discoveries, testing and validation translate into distinctive cosmetic products and measurable performance. An in-depth edition for laboratory specialists, R&D and regulatory teams.",
+      "facts": [
+        {
+          "label": "Issue",
+          "value": "Nº 01 / Q2 2027"
+        },
+        {
+          "label": "Quarterly focus",
+          "value": "Scientific evidence for cosmetic innovation"
+        },
+        {
+          "label": "Editorial status",
+          "value": "In development"
+        }
+      ],
+      "contents": [
+        "discovery-to-market-advantage",
+        "ingredient-innovation-credible",
+        "reliable-methods-reliable-decisions",
+        "evidence-behind-cosmetic-claim",
+        "one-ingredient-two-suppliers",
+        "safety-evidence-eu-uk"
+      ],
+      "contentsIntro": "Selected articles from this edition, presented across the editorial disciplines and four editorial formats.",
+      "statement": {
+        "title": "Science is useful when we know what its results mean.",
+        "text": "Each issue aims to connect measurable outcomes with risk, quality, formulation and product communication. The editorial line favours clear scope, evidence limits, documented methods and the practical consequences for the industry."
+      }
+    },
+    {
+      "id": "02",
+      "year": "2027",
+      "quarter": "Q3",
+      "cover": {
+        "variant": "light",
+        "number": "Nº 02",
+        "kicker": "Microbiology / Skin science",
+        "title": "Microbiology redefined",
+        "text": "From preservation to the skin microbiome — what microbiology can prove, and where the next frontier begins.",
+        "date": "Q3 2027",
+        "tags": "Testing · Methods · Claims"
+      },
+      "title": "Microbiology & the Next Frontier of *Skin Science*",
+      "cardTitle": "Microbiology & the Next Frontier of Skin Science",
+      "status": "Planned",
+      "caption": "Planned edition · September 2027",
+      "text": "From preservation and contamination control to the skin microbiome, novel study models and next-generation testing — what microbiology can prove, and where its limits are.",
+      "facts": [
+        {
+          "label": "Issue",
+          "value": "Nº 02 / Q3 2027"
+        },
+        {
+          "label": "Quarterly focus",
+          "value": "Microbiology and skin science"
+        },
+        {
+          "label": "Editorial status",
+          "value": "Planned"
+        }
+      ],
+      "contents": [
+        "preservative-efficacy",
+        "microbiological-quality",
+        "microbiome-friendly",
+        "sensory-research",
+        "next-generation-testing",
+        "data-driven-laboratory"
+      ],
+      "contentsIntro": "Selected articles from this edition, presented across the editorial disciplines and four editorial formats.",
+      "statement": {
+        "title": "A clean result is only the beginning of the microbiological story.",
+        "text": "The edition follows microbiological evidence from the laboratory to the product decision: study design, recovery, organism-level data and the context that determines how results can be used."
+      }
+    },
+    {
+      "id": "03",
+      "year": "2027",
+      "quarter": "Q4",
+      "cover": {
+        "variant": "violet",
+        "number": "Nº 03",
+        "kicker": "Stability / Market readiness",
+        "title": "Science of readiness",
+        "text": "Stability, packaging, documentation and claims: the evidence a product needs before it meets the market.",
+        "date": "Q4 2027",
+        "tags": "Testing · Methods · Claims"
+      },
+      "title": "The Science of *Market Readiness*",
+      "cardTitle": "The Science of Market Readiness",
+      "status": "Planned",
+      "caption": "Planned edition · December 2027",
+      "text": "Stability, packaging, sustainability and global compliance through the lens of robust evidence and commercial deployment.",
+      "facts": [
+        {
+          "label": "Issue",
+          "value": "Nº 03 / Q4 2027"
+        },
+        {
+          "label": "Quarterly focus",
+          "value": "Evidence for market readiness"
+        },
+        {
+          "label": "Editorial status",
+          "value": "Planned"
+        }
+      ],
+      "contents": [
+        "stability-product-decision",
+        "packaging-compatibility",
+        "environmental-evidence-single-indicator",
+        "environmental-claims",
+        "one-product-several-markets",
+        "beyond-the-spf-number"
+      ],
+      "contentsIntro": "Selected articles from this edition, presented across the editorial disciplines and four editorial formats.",
+      "statement": {
+        "title": "A product is ready when its evidence is ready.",
+        "text": "The closing edition of 2027 examines the documentation, stability data, packaging evidence and regulatory groundwork a product needs before it meets the market."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "preservative-efficacy",
+      "discipline": "microbiology-preservation",
+      "format": "issue-focus",
+      "issue": "02",
+      "title": "Preservative efficacy: beyond the pass/fail result",
+      "excerpt": "What ISO 11930 can tell us about protection against microbial contamination — and what requires a further interpretation.",
+      "lead": "A final classification is only one part of the preservative efficacy story. Study design, recovery, organism-level data and product context influence how results can be used.",
+      "readTime": "6 min read",
+      "art": "petri",
+      "references": [
+        {
+          "label": "ISO 11930 — Cosmetics — Microbiology — Evaluation of the antimicrobial protection of a cosmetic product",
+          "href": "https://www.iso.org/standard/75058.html"
+        }
+      ],
+      "html": "<!-- wp:paragraph -->\n<p>What ISO 11930 can tell us about protection against microbial contamination — and what requires further interpretation before a result supports a product decision.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"what-the-result-answers\">What the result actually answers</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Preservative efficacy testing helps assess how a cosmetic formulation responds to a defined microbial challenge under a defined protocol. A result needs to be read alongside the organism-specific reduction pattern, method conditions and the characteristics of the tested product.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>A classification is useful for decision-making, but it is not a substitute for reviewing the complete test report.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:quote -->\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n<p>Good evidence begins with a precise question — and ends with an interpretation that respects the limits of the method.</p>\n<!-- /wp:paragraph --></blockquote>\n<!-- /wp:quote -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"why-protocol-details-matter\">Why protocol details matter</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Sampling times, microbial recovery, neutralisation, detection limits and any deviations can affect interpretation. Comparability between laboratories depends on more than both reports naming the same standard.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The most informative evaluation starts by confirming that the tested batches, procedures and decision criteria are genuinely comparable.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"from-testing-to-decision\">From testing to a risk-based decision</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Results should be considered within the wider product safety and microbiological risk assessment, including formulation, manufacturing controls, packaging and anticipated use.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>A laboratory report supplies evidence for a decision; it does not make every downstream product decision automatically.</p>\n<!-- /wp:paragraph -->"
+    },
+    {
+      "slug": "evidence-behind-cosmetic-claim",
+      "discipline": "efficacy-claims",
+      "format": "issue-focus",
+      "issue": "01",
+      "title": "The evidence behind a cosmetic claim",
+      "excerpt": "A disciplined route from research question and study design to an appropriately supported product claim.",
+      "lead": "A claim is a conclusion. Before it reaches the label, it needs a research question, a study able to answer it and an honest reading of the results.",
+      "readTime": "7 min read",
+      "art": "flow",
+      "html": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"start-with-the-question\">Start with the question</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Every defensible claim begins with a precisely worded question: what effect, on whom, under which conditions of use and compared with what. Vague questions produce studies that cannot support specific wording.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"design-that-fits\">A design that fits the claim</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Endpoints, panel size, duration, controls and statistics should follow from the intended claim — not the other way round. Instrumental, clinical and consumer data each answer different questions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:quote -->\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n<p>The strongest claims are not the boldest ones, but the ones whose wording matches what the study actually measured.</p>\n<!-- /wp:paragraph --></blockquote>\n<!-- /wp:quote -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"from-results-to-wording\">From results to wording</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Interpreting results means reporting effect sizes, variability and limitations alongside significance. The final wording should be reviewed against the evidence and the applicable common criteria for cosmetic claims.</p>\n<!-- /wp:paragraph -->"
+    },
+    {
+      "slug": "stability-product-decision",
+      "discipline": "stability-packaging",
+      "format": "commentary",
+      "issue": "03",
+      "title": "Stability is a product decision, not a calendar",
+      "excerpt": "How to design stability programmes around risks, formulation and final packaging instead of an arbitrary number of weeks.",
+      "lead": "Twelve weeks at 40 °C is a habit, not a hypothesis. A useful stability programme starts from what could go wrong with this formula in this pack.",
+      "readTime": "5 min read",
+      "art": "wave",
+      "html": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"begin-with-risk\">Begin with risk</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Identify the failure modes that matter for the product: phase separation, viscosity drift, colour and odour change, active degradation, preservative loss or packaging interaction. The programme should be designed to detect them.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"test-the-real-product\">Test the real product</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Stability evidence is only as relevant as the samples tested. Final or representative packaging, realistic fill levels and relevant storage conditions make the difference between data and reassurance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:quote -->\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n<p>Accelerated conditions can reveal risks early — they cannot replace an understanding of the formula.</p>\n<!-- /wp:paragraph --></blockquote>\n<!-- /wp:quote -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"decide-and-document\">Decide and document</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Acceptance criteria, deviations and the rationale for the period after opening and minimum durability should be documented, so the decision can be explained and revisited.</p>\n<!-- /wp:paragraph -->"
+    },
+    {
+      "slug": "microbiome-friendly",
+      "discipline": "skin-hair-scalp-science",
+      "format": "commentary",
+      "issue": "02",
+      "title": "What does “microbiome-friendly” really mean?",
+      "excerpt": "A closer look at test models, endpoints and interpretation behind microbiome-related communication.",
+      "lead": "Microbiome claims are increasingly common, but the methods behind them vary widely. What can current models really demonstrate?",
+      "readTime": "6 min read",
+      "art": "bubbles",
+      "html": ""
+    },
+    {
+      "slug": "microbiological-quality",
+      "discipline": "microbiology-preservation",
+      "format": "case-studies",
+      "issue": "02",
+      "title": "Microbiological quality: interpreting the complete picture",
+      "excerpt": "Quantitative limits, specified organisms and product-specific risk are parts of one quality decision.",
+      "lead": "A count below the limit is only one data point. Microbiological quality is judged across limits, organisms and the product’s own risk profile.",
+      "readTime": "7 min read",
+      "art": "chart",
+      "html": ""
+    },
+    {
+      "slug": "one-ingredient-two-suppliers",
+      "discipline": "formulation-ingredients",
+      "format": "case-studies",
+      "issue": "01",
+      "title": "One ingredient, two suppliers: same evidence?",
+      "excerpt": "Why the same INCI designation is not proof of equivalent composition, quality or regulatory suitability.",
+      "lead": "Two materials can share an INCI name and still differ in impurities, carrier, origin and performance.",
+      "readTime": "6 min read",
+      "art": "lines",
+      "html": ""
+    },
+    {
+      "slug": "packaging-compatibility",
+      "discipline": "stability-packaging",
+      "format": "case-studies",
+      "issue": "03",
+      "title": "Packaging compatibility belongs in the evidence plan",
+      "excerpt": "From container–formula interactions to the documentation needed for informed product decisions.",
+      "lead": "Packaging is part of the product. Its interaction with the formula deserves the same planning as any other study.",
+      "readTime": "7 min read",
+      "art": "jar",
+      "html": ""
+    },
+    {
+      "slug": "safety-evidence-eu-uk",
+      "discipline": "safety-regulatory-affairs",
+      "format": "issue-focus",
+      "issue": "01",
+      "title": "Safety evidence across EU and UK markets",
+      "excerpt": "What remains reusable, what must be checked and why jurisdictional differences matter.",
+      "lead": "Much of the safety dossier travels between the EU and the UK — but not all of it, and not automatically.",
+      "readTime": "8 min read",
+      "art": "shield",
+      "html": ""
+    },
+    {
+      "slug": "beyond-the-spf-number",
+      "discipline": "efficacy-claims",
+      "format": "commentary",
+      "issue": "03",
+      "title": "Beyond the SPF number",
+      "excerpt": "Understanding how sun protection evidence relates to measured endpoints and consumer-facing language.",
+      "lead": "The SPF value summarises one endpoint. Reading the full evidence explains what it does — and does not — tell consumers.",
+      "readTime": "7 min read",
+      "art": "sun",
+      "html": ""
+    },
+    {
+      "slug": "discovery-to-market-advantage",
+      "discipline": "formulation-ingredients",
+      "format": "issue-focus",
+      "issue": "01",
+      "title": "From scientific discovery to market advantage",
+      "excerpt": "How an emerging technology moves from a research result to a differentiated product concept.",
+      "lead": "Between a promising result and a differentiated product lie validation, formulation, evidence and positioning.",
+      "readTime": "9 min read",
+      "art": "lines",
+      "html": ""
+    },
+    {
+      "slug": "ingredient-innovation-credible",
+      "discipline": "formulation-ingredients",
+      "format": "commentary",
+      "issue": "01",
+      "title": "Ingredient innovation: what makes a new active credible?",
+      "excerpt": "Distinguishing a compelling ingredient story from evidence of relevant activity in the finished formula.",
+      "lead": "In vitro activity is a start. Credibility comes from evidence in conditions that resemble real use.",
+      "readTime": "7 min read",
+      "art": "lines",
+      "html": ""
+    },
+    {
+      "slug": "reliable-methods-reliable-decisions",
+      "discipline": "methods-validation",
+      "format": "issue-focus",
+      "issue": "01",
+      "title": "Reliable methods, reliable decisions",
+      "excerpt": "Why repeatability, reproducibility and fit-for-purpose measurement matter in innovative product testing.",
+      "lead": "A method is reliable when it gives the same answer for the right reasons — repeatedly, and in other hands.",
+      "readTime": "8 min read",
+      "art": "chart",
+      "html": ""
+    },
+    {
+      "slug": "data-driven-laboratory",
+      "discipline": "digital-ai-testing",
+      "format": "lab-spotlight",
+      "issue": "02",
+      "title": "The data-driven cosmetic laboratory",
+      "excerpt": "Automation, LIMS, digital traceability and analytical data governance in modern testing operations.",
+      "lead": "Digital tools change how laboratories generate, store and defend their data.",
+      "readTime": "7 min read",
+      "art": "chart",
+      "html": ""
+    },
+    {
+      "slug": "sensory-research",
+      "discipline": "skin-hair-scalp-science",
+      "format": "case-studies",
+      "issue": "02",
+      "title": "How sensory research informs product performance",
+      "excerpt": "Connecting consumer perception, validated questionnaires and instrumental measurements.",
+      "lead": "What consumers feel and what instruments measure can be connected — if the study is designed for it.",
+      "readTime": "7 min read",
+      "art": "bubbles",
+      "html": ""
+    },
+    {
+      "slug": "next-generation-testing",
+      "discipline": "methods-validation",
+      "format": "lab-spotlight",
+      "issue": "02",
+      "title": "Next-generation testing for cosmetic innovation",
+      "excerpt": "Emerging in vitro and ex vivo methods, skin models and innovative analytical platforms.",
+      "lead": "New approach methodologies are expanding what can be demonstrated without animal testing.",
+      "readTime": "8 min read",
+      "art": "flow",
+      "html": ""
+    },
+    {
+      "slug": "environmental-evidence-single-indicator",
+      "discipline": "stability-packaging",
+      "format": "commentary",
+      "issue": "03",
+      "title": "Environmental evidence beyond a single indicator",
+      "excerpt": "How LCA, PEF and product-specific datasets affect the credibility of environmental comparisons.",
+      "lead": "A single footprint figure rarely tells the whole environmental story.",
+      "readTime": "9 min read",
+      "art": "wave",
+      "html": ""
+    },
+    {
+      "slug": "one-product-several-markets",
+      "discipline": "safety-regulatory-affairs",
+      "format": "case-studies",
+      "issue": "03",
+      "title": "One product, several markets: what evidence travels?",
+      "excerpt": "Comparing the reuse and limits of evidence between EU, UK and other regulatory frameworks.",
+      "lead": "Global launches depend on knowing which evidence can be reused and which must be rebuilt.",
+      "readTime": "6 min read",
+      "art": "shield",
+      "html": ""
+    },
+    {
+      "slug": "environmental-claims",
+      "discipline": "safety-regulatory-affairs",
+      "format": "commentary",
+      "issue": "03",
+      "title": "Environmental claims require environmental evidence",
+      "excerpt": "Evaluating whether product and packaging sustainability statements are supported by suitable methods.",
+      "lead": "Green claims are scientific claims, and they deserve the same scrutiny.",
+      "readTime": "8 min read",
+      "art": "jar",
+      "html": ""
+    },
+    {
+      "slug": "designing-reproducible-testing-protocol",
+      "discipline": "methods-validation",
+      "format": "issue-focus",
+      "issue": "01",
+      "title": "Designing a reproducible testing protocol",
+      "excerpt": "Controls, endpoints and practical sources of uncertainty.",
+      "lead": "Reproducibility is designed in, not checked at the end. A protocol decides in advance which variability matters and how it will be controlled.",
+      "readTime": "7 min read",
+      "art": "chart",
+      "html": ""
+    },
+    {
+      "slug": "when-test-results-disagree",
+      "discipline": "methods-validation",
+      "format": "case-studies",
+      "issue": "02",
+      "title": "When test results disagree",
+      "excerpt": "A proposed case study on method selection and interpretation.",
+      "lead": "Two laboratories, two methods, two answers. What the disagreement reveals about the question that was actually asked.",
+      "readTime": "6 min read",
+      "art": "bars",
+      "html": ""
+    }
+  ],
+  "options": {
+    "site": {
+      "nav": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Issues",
+          "href": "/issues"
+        },
+        {
+          "label": "Articles",
+          "href": "/articles"
+        },
+        {
+          "label": "Topics",
+          "href": "/topics"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        }
+      ],
+      "headerCta": {
+        "label": "For partners",
+        "href": "/partners"
+      },
+      "footer": {
+        "tagline": "Testing, Methods & Product Claims.",
+        "text": "An independent editorial concept, dedicated to what science can demonstrate, and how evidence informs responsible product decisions.",
+        "columns": [
+          {
+            "title": "Explore",
+            "links": [
+              {
+                "label": "All issues",
+                "href": "/issues"
+              },
+              {
+                "label": "Articles",
+                "href": "/articles"
+              },
+              {
+                "label": "Research topics",
+                "href": "/topics"
+              }
+            ]
+          },
+          {
+            "title": "Publication",
+            "links": [
+              {
+                "label": "Our perspective",
+                "href": "/about"
+              },
+              {
+                "label": "Advertise with us",
+                "href": "/partners"
+              },
+              {
+                "label": "Advertising enquiries",
+                "href": "/partners#enquiry"
+              }
+            ]
+          },
+          {
+            "title": "Focus",
+            "links": [
+              {
+                "label": "Methods & Validation",
+                "href": "/topics/methods-validation"
+              },
+              {
+                "label": "Efficacy & Claims",
+                "href": "/topics/efficacy-claims"
+              },
+              {
+                "label": "Microbiology & Preservation",
+                "href": "/topics/microbiology-preservation"
+              },
+              {
+                "label": "Safety & Regulatory Affairs",
+                "href": "/topics/safety-regulatory-affairs"
+              }
+            ]
+          }
+        ],
+        "copyright": "© 2027 Cosmetic Evidence — Design and editorial prototype",
+        "disclaimer": "All issues, articles and partner placements are illustrative. Brands shown are placeholders, not endorsements or affiliations."
+      }
+    },
+    "home": {
+      "seo": {
+        "title": "Cosmetic Evidence Magazine — The science behind cosmetic products",
+        "description": "The European quarterly exploring cosmetic science, testing, innovation and defensible evidence for R&D leaders, laboratories and product teams."
+      },
+      "hero": {
+        "eyebrow": "Testing, methods & product claims",
+        "title": "The science behind *cosmetic products.*",
+        "text": "An international specialist publication dedicated to cosmetic research, testing methodologies, product safety, efficacy assessment and claims substantiation.",
+        "primary": {
+          "label": "Explore the magazine",
+          "href": "/issues"
+        },
+        "secondary": {
+          "label": "Discover our editorial scope",
+          "href": "#editorial-scope"
+        },
+        "cover": {
+          "variant": "dark",
+          "number": "Nº 01",
+          "kicker": "Science / Innovation",
+          "title": "Evidence of innovation",
+          "text": "How scientific discoveries, testing and validation translate into distinctive cosmetic products and measurable performance.",
+          "date": "Q2 2027",
+          "tags": "Testing · Methods · Claims"
+        },
+        "badge": {
+          "label": "Inaugural issue",
+          "value": "01/03",
+          "caption": "Q2 2027 · Launch edition"
+        }
+      },
+      "stats": [
+        {
+          "value": "8",
+          "label": "Editorial Disciplines",
+          "icon": "editorial-disciplines"
+        },
+        {
+          "value": "100%",
+          "label": "Focused on Cosmetic Science",
+          "icon": "cosmetic-science"
+        },
+        {
+          "value": "10,000+",
+          "label": "Distribution Contacts",
+          "icon": "distribution-contacts"
+        }
+      ],
+      "statsNote": "Distribution contacts refer to the planned contact database at launch, not verified readership or subscriber numbers.",
+      "spotlight": {
+        "eyebrow": "Inaugural edition / Q2 2027",
+        "title": "Introducing the first issue",
+        "intro": "Scientific evidence for cosmetic innovation. Explore how research, testing and validation inform cosmetic product development.",
+        "allLink": {
+          "label": "View all issues",
+          "href": "/issues"
+        },
+        "cover": {
+          "variant": "dark",
+          "number": "Nº 01",
+          "kicker": "Science / Innovation",
+          "title": "Evidence of innovation",
+          "text": "How scientific discoveries, testing and validation translate into distinctive cosmetic products and measurable performance.",
+          "date": "Q2 2027",
+          "tags": "Testing · Methods · Claims"
+        },
+        "kicker": "Issue 01 · Q2 2027",
+        "heading": "The evidence behind *innovation.*",
+        "text": [
+          "How can the innovative properties of a cosmetic product be demonstrated scientifically? Which research methods provide relevant evidence, and how should their results be interpreted?",
+          "Our inaugural edition will examine the relationship between ingredient innovation, formulation research, experimental design, product performance and the substantiation of cosmetic claims."
+        ],
+        "facts": [
+          {
+            "label": "Quarterly focus",
+            "value": "Scientific evidence for cosmetic innovation"
+          },
+          {
+            "label": "Featured topics",
+            "value": "Formulation · Testing · Efficacy · Claims"
+          },
+          {
+            "label": "Publication",
+            "value": "Q2 2027"
+          },
+          {
+            "label": "Editorial status",
+            "value": "In development"
+          }
+        ],
+        "primary": {
+          "label": "Explore the editorial programme",
+          "href": "/issues/01"
+        },
+        "secondary": {
+          "label": "Register for the first issue",
+          "href": "#newsletter"
+        }
+      },
+      "articles": {
+        "eyebrow": "Research & editorial insights",
+        "title": "Research, methods and scientific interpretation.",
+        "intro": "Expert analysis of scientific publications, testing methodologies, regulatory developments and research challenges relevant to cosmetic product development and evaluation.",
+        "more": {
+          "label": "All articles & series",
+          "href": "/articles"
+        },
+        "articleSlugs": [
+          "preservative-efficacy",
+          "evidence-behind-cosmetic-claim",
+          "stability-product-decision"
+        ]
+      },
+      "scope": {
+        "eyebrow": "Editorial scope",
+        "title": "Explore the science behind cosmetics.",
+        "intro": "Eight editorial disciplines dedicated to cosmetic science, research methodologies, product testing and claims substantiation."
+      },
+      "formats": {
+        "eyebrow": "Editorial formats",
+        "title": "Different perspectives. Shared scientific purpose.",
+        "intro": "Explore cosmetic research through thematic reviews, practical case studies, laboratory perspectives and expert commentary."
+      },
+      "events": {
+        "eyebrow": "Sponsored event listings",
+        "title": "Industry events.",
+        "intro": "Discover conferences, exhibitions and professional events relevant to cosmetic science and the cosmetics industry.",
+        "cta": {
+          "label": "Promote your event",
+          "href": "/partners#enquiry"
+        },
+        "items": [
+          {
+            "year": "2027",
+            "city": "Barcelona",
+            "region": "Industry events · Europe",
+            "theme": "Ingredients & formulation",
+            "name": "in-cosmetics Global",
+            "date": "6–8 April 2027",
+            "place": "Barcelona, Spain",
+            "href": "https://www.in-cosmetics.com/",
+            "color": "#1f4a3d"
+          },
+          {
+            "year": "2027",
+            "city": "New York",
+            "region": "Industry events · North America",
+            "theme": "Cosmetic science & ingredients",
+            "name": "NYSCC Suppliers’ Day",
+            "date": "8–9 June 2027",
+            "place": "New York, United States",
+            "href": "https://nyscc.org/",
+            "color": "#1c2b4f"
+          },
+          {
+            "year": "2027",
+            "city": "Basel",
+            "region": "Industry events · Europe",
+            "theme": "Scientific congress",
+            "name": "37th IFSCC Congress",
+            "date": "13–15 September 2027",
+            "place": "Basel, Switzerland",
+            "href": "https://ifscc.org/",
+            "color": "#3d2c6b"
+          },
+          {
+            "year": "2027",
+            "city": "Bangkok",
+            "region": "Industry events · Asia",
+            "theme": "Ingredients & innovation",
+            "name": "in-cosmetics Asia",
+            "date": "2–4 November 2027",
+            "place": "Bangkok, Thailand",
+            "href": "https://www.in-cosmetics.com/",
+            "color": "#7a3b26"
+          }
+        ]
+      },
+      "editions": {
+        "eyebrow": "2027 Editorial programme",
+        "title": [
+          "Three editions.",
+          "One editorial perspective."
+        ],
+        "intro": [
+          "Three editions examining the scientific, methodological and technological developments influencing cosmetic product research, development and evaluation.",
+          "Each planned issue will feature a dedicated Issue Focus, complemented by contributions across eight editorial disciplines and four editorial formats."
+        ]
+      },
+      "newsletter": {
+        "eyebrow": "The editorial letter",
+        "title": "From scientific publications to industry practice.",
+        "text": "A curated selection of research, methodological analysis and scientific commentary with practical relevance to cosmetic product development and testing.",
+        "placeholder": "Your professional email address",
+        "button": "Subscribe",
+        "note": "Research insights for informed professional decisions."
+      }
+    },
+    "ads": {
+      "slots": [
+        {
+          "code": "HP-01",
+          "width": 970,
+          "height": 90,
+          "title": "Homepage leaderboard",
+          "caption": "Digital display advertising"
+        },
+        {
+          "code": "HP-02",
+          "width": 970,
+          "height": 180,
+          "title": "Founding Partner 2027",
+          "caption": "Annual advertising programme"
+        },
+        {
+          "code": "HP-03",
+          "width": 970,
+          "height": 250,
+          "title": "Homepage display banner",
+          "caption": "Digital display advertising"
+        },
+        {
+          "code": "IS-01",
+          "width": 970,
+          "height": 180,
+          "title": "Issue website partner",
+          "caption": "Issue website partner"
+        },
+        {
+          "code": "AR-01",
+          "width": 970,
+          "height": 90,
+          "title": "Article library banner",
+          "caption": "Digital display advertising"
+        },
+        {
+          "code": "AR-03",
+          "width": 970,
+          "height": 90,
+          "title": "Article end banner",
+          "caption": "Digital display advertising"
+        },
+        {
+          "code": "TP-01",
+          "width": 970,
+          "height": 90,
+          "title": "Topics directory banner",
+          "caption": "Digital display advertising"
+        },
+        {
+          "code": "TP-02",
+          "width": 970,
+          "height": 180,
+          "title": "Topic advertiser",
+          "caption": "Topic advertising"
+        }
+      ]
+    },
+    "pages": {
+      "archive": {
+        "hero": {
+          "eyebrow": "2027 Editorial programme",
+          "title": "The quarterly *archive.*",
+          "intro": "Explore the planned and published editions of COSMETIC EVIDENCE MAGAZINE, dedicated to the science, methods and evidence behind cosmetic products."
+        }
+      },
+      "journal": {
+        "hero": {
+          "eyebrow": "Research & editorial insights",
+          "title": "The editorial library.",
+          "intro": "Explore scientific reviews, methodological analysis, case studies and expert perspectives across the disciplines shaping cosmetic research and testing."
+        }
+      },
+      "topics": {
+        "hero": {
+          "eyebrow": "Editorial scope",
+          "title": "Explore the science behind *cosmetics.*",
+          "intro": "Eight editorial disciplines examining the methods, evidence and technologies that underpin cosmetic product development, testing, safety and claims substantiation."
+        },
+        "map": {
+          "eyebrow": "Editorial map",
+          "title": "Find your area of interest"
+        },
+        "formats": {
+          "eyebrow": "Editorial formats",
+          "title": "Different perspectives. Shared scientific purpose.",
+          "intro": "Explore cosmetic research through thematic reviews, practical case studies, laboratory perspectives and expert commentary."
+        },
+        "preview": {
+          "eyebrow": "Editorial preview",
+          "title": "Topics in focus",
+          "intro": "A selection of proposed articles across our editorial disciplines."
+        }
+      },
+      "topic": {
+        "sidebar": "All editorial topics",
+        "scopeEyebrow": "Editorial scope",
+        "preview": {
+          "eyebrow": "Editorial preview",
+          "title": "Research & perspectives",
+          "intro": "Planned articles within this editorial discipline."
+        }
+      },
+      "about": {
+        "hero": {
+          "eyebrow": "About the magazine",
+          "title": "Cosmetic science. *Delivered.*",
+          "intro": [
+            "COSMETIC EVIDENCE MAGAZINE is an international specialist publication dedicated to cosmetic science, research methodologies, product testing and claims substantiation.",
+            "It brings together scientific knowledge, methodological expertise and industry perspectives to examine the evidence underpinning cosmetic product development, safety, efficacy and innovation."
+          ]
+        },
+        "purpose": {
+          "eyebrow": "Our editorial purpose",
+          "title": "From scientific research to *industry practice.*",
+          "text": [
+            "Scientific findings are most valuable when their relevance, reliability and limitations are understood.",
+            "Our editorial purpose is to support informed professional decision-making and the exchange of scientific knowledge across the global cosmetics industry."
+          ]
+        },
+        "scope": {
+          "eyebrow": "Our editorial scope",
+          "title": "Eight disciplines. *A shared scientific focus.*",
+          "intro": "Our editorial scope encompasses eight complementary disciplines, covering the biological, methodological, technological and regulatory foundations of cosmetic product research and evaluation.",
+          "link": {
+            "label": "Explore our editorial scope",
+            "href": "/topics"
+          }
+        },
+        "principles": {
+          "eyebrow": "Editorial principles",
+          "title": "The standards behind *our work.*",
+          "items": [
+            {
+              "label": "01 / Evidence",
+              "title": "Scientific rigour.",
+              "text": "We prioritise traceable sources, methodological transparency and the critical evaluation of scientific evidence."
+            },
+            {
+              "label": "02 / Interpretation",
+              "title": "Scientific context.",
+              "text": "Research findings are considered within their methodological context, acknowledging limitations, uncertainty and the strength of the available evidence."
+            },
+            {
+              "label": "03 / Integrity",
+              "title": "Editorial independence.",
+              "text": "Editorial decisions remain independent of commercial interests. Advertising and sponsored content are clearly identified and distinguished from editorial material."
+            }
+          ]
+        },
+        "readership": {
+          "eyebrow": "Our readership",
+          "title": [
+            "One industry.",
+            "Many perspectives."
+          ],
+          "intro": "COSMETIC EVIDENCE MAGAZINE is written for professionals whose work depends on scientific knowledge, reliable research and evidence-based decision-making across the global cosmetics industry.",
+          "items": [
+            {
+              "icon": "manufacturers-brands",
+              "title": "Manufacturers & Brands"
+            },
+            {
+              "icon": "laboratories-cros",
+              "title": "Laboratories & CROs"
+            },
+            {
+              "icon": "rd-formulation",
+              "title": "R&D & Formulation"
+            },
+            {
+              "icon": "quality-regulatory",
+              "title": "Quality & Regulatory Affairs"
+            },
+            {
+              "icon": "academic-researchers",
+              "title": "Scientists & Academic Researchers"
+            },
+            {
+              "icon": "claims-communication",
+              "title": "Product Claims & Scientific Communication"
+            },
+            {
+              "icon": "ingredient-suppliers",
+              "title": "Ingredient Suppliers"
+            },
+            {
+              "icon": "packaging-technology",
+              "title": "Packaging & Technology Providers"
+            }
+          ]
+        },
+        "international": {
+          "eyebrow": "International perspective",
+          "title": "Science beyond *borders.*",
+          "text": [
+            "Cosmetic research is a global endeavour. Its development draws on scientific expertise, research infrastructure and innovation across countries, markets and institutions."
+          ]
+        },
+        "numbers": {
+          "eyebrow": "The magazine in numbers",
+          "items": [
+            {
+              "value": "8",
+              "label": "Editorial disciplines",
+              "icon": "editorial-disciplines"
+            },
+            {
+              "value": "100%",
+              "label": "Focused on cosmetic science",
+              "icon": "cosmetic-science"
+            },
+            {
+              "value": "10,000+",
+              "label": "Planned distribution contacts",
+              "icon": "distribution-contacts"
+            }
+          ],
+          "note": "Distribution contacts refer to the planned contact database at launch, not verified readership or subscriber numbers."
+        },
+        "integrity": {
+          "eyebrow": "Editorial & commercial integrity",
+          "title": "Independent editorial judgement.",
+          "text": [
+            "Commercial partnerships support the development of COSMETIC EVIDENCE MAGAZINE and provide organisations with opportunities to communicate their expertise, services and technologies within a relevant professional environment.",
+            "Advertising relationships do not determine editorial selection, scientific interpretation or independent conclusions. All paid content and advertising placements are clearly identified."
+          ],
+          "link": {
+            "label": "Explore advertising opportunities",
+            "href": "/partners"
+          }
+        }
+      },
+      "partners": {
+        "hero": {
+          "eyebrow": "Advertising & partnerships",
+          "title": "Connect with cosmetic research specialists.",
+          "intro": "Advertising opportunities for organisations whose expertise, services or technologies support cosmetic research and testing."
+        },
+        "formats": {
+          "eyebrow": "Media opportunities",
+          "title": "Advertising formats",
+          "intro": "Explore advertising opportunities in the magazine and across its digital channels.",
+          "mapLink": "View placement map",
+          "items": [
+            {
+              "icon": "founding-partner",
+              "title": "Founding Partner 2027",
+              "kicker": "Annual advertising programme",
+              "text": "Annual advertising programme spanning three planned editions.",
+              "featured": true
+            },
+            {
+              "icon": "magazine-advertising",
+              "title": "Magazine Advertising",
+              "text": "Display advertising and cover positions within the magazine."
+            },
+            {
+              "icon": "issue-website-partner",
+              "title": "Issue Website Partner",
+              "text": "A dedicated advertising placement on an issue website."
+            },
+            {
+              "icon": "topic-advertising",
+              "title": "Topic Advertising",
+              "text": "Dedicated advertising placements within one of eight specialist editorial disciplines."
+            },
+            {
+              "icon": "digital-display",
+              "title": "Digital Display Advertising",
+              "text": "Clearly identified homepage, sitewide and article display placements."
+            },
+            {
+              "icon": "sponsored-content",
+              "title": "Sponsored Content",
+              "text": "Clearly labelled commercial material, separate from independent editorial content."
+            },
+            {
+              "icon": "newsletter-advertising",
+              "title": "Newsletter Advertising",
+              "text": "Advertising placements within planned email communications."
+            },
+            {
+              "icon": "sponsored-lab-profile",
+              "title": "Sponsored Laboratory Profile",
+              "text": "A clearly labelled commercial profile distinct from independent Lab Spotlight coverage."
+            },
+            {
+              "icon": "linkedin-advertising",
+              "title": "LinkedIn Advertising",
+              "text": "Advertising opportunities within planned LinkedIn communications."
+            },
+            {
+              "icon": "event-promotion",
+              "title": "Event Promotion",
+              "text": "Promotion of industry events in the website events section."
+            }
+          ],
+          "mapTitle": "Website placement map",
+          "mapPages": {
+            "HP-01": "Homepage · below the header",
+            "HP-02": "Homepage, Issues, issue pages",
+            "HP-03": "Homepage · after articles",
+            "IS-01": "Issues, issue pages",
+            "AR-01": "Articles · editorial library",
+            "AR-03": "Article pages · after the text",
+            "TP-01": "Topics",
+            "TP-02": "Each discipline page"
+          }
+        },
+        "mapNote": "Placement map is illustrative; availability and specifications are confirmed on enquiry.",
+        "topics": {
+          "eyebrow": "Topic advertising",
+          "title": "Connect with specialists in your field.",
+          "intro": "Explore advertising opportunities within our eight specialist disciplines."
+        },
+        "independence": {
+          "title": "Editorial independence",
+          "text": "Commercial participation does not influence the selection, assessment or conclusions of editorial materials. The formats are a preview, not a binding offer or full rate card."
+        },
+        "work": {
+          "eyebrow": "Advertising formats",
+          "title": "Work with the magazine.",
+          "items": [
+            "Display advertising & issue placements",
+            "Clearly labelled sponsored features",
+            "Newsletter and digital sponsorship",
+            "Knowledge events & special reports"
+          ],
+          "note": "Media kit, availability and 2027 rates are available on request."
+        },
+        "enquiry": {
+          "eyebrow": "Enquiry",
+          "title": "Start a conversation.",
+          "other": "Other",
+          "button": "Send enquiry",
+          "note": "We reply within two working days. Your data is used only to answer your enquiry."
+        }
+      }
+    },
+    "forms": {
+      "settings": {
+        "recipients": [],
+        "fromName": "Cosmetic Evidence Magazine",
+        "autoReply": false,
+        "replyText": "Thank you for your message. We have received it and will reply within two working days.\n\nCOSMETIC EVIDENCE MAGAZINE"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+# Static build → dhosting (public_html of cosmeticevidence.com) over FTPS.
+# Runs on push to main, from the WordPress plugin on every save (repository_dispatch),
+# or by hand (Actions → Deploy → Run workflow).
+# Upload only adds / overwrites files; it never deletes anything on the server.
+#
+# Repository settings → Secrets and variables → Actions:
+#   Variables: WP_API_URL            https://cms.cosmeticevidence.com/wp-json/ce/v1
+#              NEXT_PUBLIC_SITE_URL  https://cosmeticevidence.com
+#              NEXT_PUBLIC_FORMS_URL https://cms.cosmeticevidence.com/wp-json/ce/v1/forms
+#              NEXT_PUBLIC_TURNSTILE_SITE_KEY (optional)
+#              FTP_DIR               remote folder of the site, e.g. /cosmeticevidence.com/public_html
+#   Secrets:   FTP_HOST, FTP_USER, FTP_PASSWORD (an FTP account limited to that folder)
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [wp-content-changed]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Build (static export from WordPress)
+        env:
+          STATIC_EXPORT: '1'
+          WP_API_URL: ${{ vars.WP_API_URL }}
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
+          NEXT_PUBLIC_FORMS_URL: ${{ vars.NEXT_PUBLIC_FORMS_URL }}
+          NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.NEXT_PUBLIC_TURNSTILE_SITE_KEY }}
+        run: npm run build
+
+      - name: Check output
+        run: test -f out/index.html && test -f out/articles/index.html
+
+      - name: Upload to dhosting (FTPS)
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          lftp -u "$FTP_USER","$FTP_PASSWORD" "$FTP_HOST" <<LFTP
+          set ftp:ssl-force true
+          set net:max-retries 3
+          mirror --reverse --only-newer --parallel=4 out/ "$FTP_DIR"
+          bye
+          LFTP

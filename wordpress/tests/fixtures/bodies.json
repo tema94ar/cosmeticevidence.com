@@ -1,0 +1,117 @@
+{
+ "preservative-efficacy": [
+  {
+   "type": "p",
+   "text": "What ISO 11930 can tell us about protection against microbial contamination — and what requires further interpretation before a result supports a product decision."
+  },
+  {
+   "type": "h2",
+   "id": "what-the-result-answers",
+   "text": "What the result actually answers"
+  },
+  {
+   "type": "p",
+   "text": "Preservative efficacy testing helps assess how a cosmetic formulation responds to a defined microbial challenge under a defined protocol. A result needs to be read alongside the organism-specific reduction pattern, method conditions and the characteristics of the tested product."
+  },
+  {
+   "type": "p",
+   "text": "A classification is useful for decision-making, but it is not a substitute for reviewing the complete test report."
+  },
+  {
+   "type": "quote",
+   "text": "Good evidence begins with a precise question — and ends with an interpretation that respects the limits of the method."
+  },
+  {
+   "type": "h2",
+   "id": "why-protocol-details-matter",
+   "text": "Why protocol details matter"
+  },
+  {
+   "type": "p",
+   "text": "Sampling times, microbial recovery, neutralisation, detection limits and any deviations can affect interpretation. Comparability between laboratories depends on more than both reports naming the same standard."
+  },
+  {
+   "type": "p",
+   "text": "The most informative evaluation starts by confirming that the tested batches, procedures and decision criteria are genuinely comparable."
+  },
+  {
+   "type": "h2",
+   "id": "from-testing-to-decision",
+   "text": "From testing to a risk-based decision"
+  },
+  {
+   "type": "p",
+   "text": "Results should be considered within the wider product safety and microbiological risk assessment, including formulation, manufacturing controls, packaging and anticipated use."
+  },
+  {
+   "type": "p",
+   "text": "A laboratory report supplies evidence for a decision; it does not make every downstream product decision automatically."
+  }
+ ],
+ "evidence-behind-cosmetic-claim": [
+  {
+   "type": "h2",
+   "id": "start-with-the-question",
+   "text": "Start with the question"
+  },
+  {
+   "type": "p",
+   "text": "Every defensible claim begins with a precisely worded question: what effect, on whom, under which conditions of use and compared with what. Vague questions produce studies that cannot support specific wording."
+  },
+  {
+   "type": "h2",
+   "id": "design-that-fits",
+   "text": "A design that fits the claim"
+  },
+  {
+   "type": "p",
+   "text": "Endpoints, panel size, duration, controls and statistics should follow from the intended claim — not the other way round. Instrumental, clinical and consumer data each answer different questions."
+  },
+  {
+   "type": "quote",
+   "text": "The strongest claims are not the boldest ones, but the ones whose wording matches what the study actually measured."
+  },
+  {
+   "type": "h2",
+   "id": "from-results-to-wording",
+   "text": "From results to wording"
+  },
+  {
+   "type": "p",
+   "text": "Interpreting results means reporting effect sizes, variability and limitations alongside significance. The final wording should be reviewed against the evidence and the applicable common criteria for cosmetic claims."
+  }
+ ],
+ "stability-product-decision": [
+  {
+   "type": "h2",
+   "id": "begin-with-risk",
+   "text": "Begin with risk"
+  },
+  {
+   "type": "p",
+   "text": "Identify the failure modes that matter for the product: phase separation, viscosity drift, colour and odour change, active degradation, preservative loss or packaging interaction. The programme should be designed to detect them."
+  },
+  {
+   "type": "h2",
+   "id": "test-the-real-product",
+   "text": "Test the real product"
+  },
+  {
+   "type": "p",
+   "text": "Stability evidence is only as relevant as the samples tested. Final or representative packaging, realistic fill levels and relevant storage conditions make the difference between data and reassurance."
+  },
+  {
+   "type": "quote",
+   "text": "Accelerated conditions can reveal risks early — they cannot replace an understanding of the formula."
+  },
+  {
+   "type": "h2",
+   "id": "decide-and-document",
+   "text": "Decide and document"
+  },
+  {
+   "type": "p",
+   "text": "Acceptance criteria, deviations and the rationale for the period after opening and minimum durability should be documented, so the decision can be explained and revisited."
+  }
+ ]
+}

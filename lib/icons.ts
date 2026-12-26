@@ -1,0 +1,61 @@
+/**
+ * COSMETIC EVIDENCE icon library — Final v2.1 (client-supplied, 24×24 grid, stroke 1.25).
+ * Generated from svg/currentColor/*.svg. Do not edit by hand.
+ */
+
+export const ceIconIds = ["academic-researchers", "archive", "arrow-right", "arrow-up-right", "calendar", "case-studies", "check", "chevron-down", "claims-communication", "clock", "close", "commentary", "cosmetic-science", "digital-ai-testing", "digital-display", "distribution-contacts", "download", "editorial-disciplines", "efficacy-claims", "email", "event-promotion", "filter", "formulation-ingredients", "founding-partner", "globe", "ingredient-suppliers", "issue-focus", "issue-website-partner", "lab-spotlight", "laboratories-cros", "linkedin-advertising", "location", "magazine-advertising", "manufacturers-brands", "menu", "methods-validation", "microbiology-preservation", "newsletter-advertising", "packaging-technology", "quality-regulatory", "rd-formulation", "reference", "safety-regulatory", "search", "share", "skin-hair-scalp", "sponsored-content", "sponsored-lab-profile", "stability-packaging", "topic-advertising"] as const;
+
+export type CeIconId = (typeof ceIconIds)[number];
+
+export const ceIcons: Record<CeIconId, string> = {
+  "academic-researchers": "<path d=\"m3 8 9-5 9 5-9 5zM6 10v6q6 5 12 0v-6M21 8v7\"/>",
+  "archive": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"4\" rx=\".5\"/><path d=\"M5 8v12h14V8M10 12h4\"/>",
+  "arrow-right": "<path d=\"M4 12h15m-6-6 6 6-6 6\"/>",
+  "arrow-up-right": "<path d=\"M6 18 18 6M8 6h10v10\"/>",
+  "calendar": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"1\"/><path d=\"M8 3v4m8-4v4M4 9h16\"/>",
+  "case-studies": "<path d=\"M6 3.5h8l4 4v13H6zM14 3.5V8h4M9 12h6M9 16h6\"/>",
+  "check": "<path d=\"m5 12 4 4L19 6\"/>",
+  "chevron-down": "<path d=\"m6 9 6 6 6-6\"/>",
+  "claims-communication": "<path d=\"M5 4h14v16H5zM8 8h8m-8 4h8m-8 4h4\"/>",
+  "clock": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 6v6l4 2\"/>",
+  "close": "<path d=\"m6 6 12 12M18 6 6 18\"/>",
+  "commentary": "<path d=\"M4 5h16v12H9l-5 4zM8 9h8M8 13h5\"/>",
+  "cosmetic-science": "<path d=\"M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/>",
+  "digital-ai-testing": "<path d=\"M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM9 9h6v6H9ZM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3\"/>",
+  "digital-display": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1\"/><path d=\"M12 17v4M8 21h8M6 7h12v4H6z\"/>",
+  "distribution-contacts": "<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 20v-2a6 6 0 0 1 12 0v2M16 4.3a3 3 0 0 1 0 5.4M17 13a5 5 0 0 1 4 5v2\"/>",
+  "download": "<path d=\"M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5\"/>",
+  "editorial-disciplines": "<path d=\"m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5\"/>",
+  "efficacy-claims": "<path d=\"M4 20h17M5 16v-4h3v4M11 16V8h3v8M17 16V4h3v12\"/>",
+  "email": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1\"/><path d=\"m3 6 9 7 9-7\"/>",
+  "event-promotion": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"1\"/><path d=\"M8 3v4m8-4v4M4 9h16\"/><rect x=\"10\" y=\"12\" width=\"4\" height=\"4\" rx=\".4\" fill=\"currentColor\" stroke=\"none\"/>",
+  "filter": "<path d=\"M4 5h16l-6 7v6l-4 2v-8z\"/>",
+  "formulation-ingredients": "<path d=\"M12 3C10 7 5 12 5 15a7 7 0 0 0 14 0c0-3-5-8-7-12ZM6 14q3-2 6 0t6 0\"/>",
+  "founding-partner": "<path d=\"M10 8l3-3a4.2 4.2 0 0 1 6 6l-3 3 M14 16l-3 3a4.2 4.2 0 0 1-6-6l3-3 M9 15l6-6\"/>",
+  "globe": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/><path d=\"M3 12h18\"/>",
+  "ingredient-suppliers": "<circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"17\" cy=\"5.5\" r=\"3\"/><circle cx=\"17\" cy=\"18.5\" r=\"3\"/><path d=\"m8.6 10.5 5.8-3.5m-5.8 6.5 5.8 3.5\"/>",
+  "issue-focus": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/>",
+  "issue-website-partner": "<path d=\"M5 3h14v18l-7-4-7 4zM12 6l1.3 2.6 2.9.4-2.1 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.1-2 2.9-.4z\"/>",
+  "lab-spotlight": "<path d=\"M5 3h5M6 3v11a1.5 1.5 0 0 0 3 0V3M14 3h5M15 3v11a1.5 1.5 0 0 0 3 0V3M3 11h18M4 11v9h16v-9\"/>",
+  "laboratories-cros": "<path d=\"M5 4h6M6 4v13a2 2 0 0 0 4 0V4M6 12h4M14 4h6M15 4v13a2 2 0 0 0 4 0V4M15 10h4\"/>",
+  "linkedin-advertising": "<circle cx=\"8\" cy=\"7\" r=\"3\"/><path d=\"M2.5 19v-2a5.5 5.5 0 0 1 11 0v2M17 8h5m-5 4h5m-5 4h5\"/>",
+  "location": "<path d=\"M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.3\"/>",
+  "magazine-advertising": "<path d=\"M3 5h5q4 0 4 3 0-3 4-3h5v14h-5q-4 0-4 2-1-2-4-2H3zM12 8v13\"/><path d=\"M15 9h3v6h-3z\"/>",
+  "manufacturers-brands": "<path d=\"M3 20V10l6 3V7l6 3V4h5v16zM7 17h1m4 0h1m4 0h1\"/>",
+  "menu": "<path d=\"M4 7h16M4 12h16M4 17h16\"/>",
+  "methods-validation": "<path d=\"M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10\"/>",
+  "microbiology-preservation": "<path d=\"M3 9a9 5 0 1 0 18 0 9 5 0 1 0-18 0ZM3 9v5a9 5 0 0 0 18 0V9M8 8h.1M15 7h.1M12 11h.1\"/>",
+  "newsletter-advertising": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1\"/><path d=\"m3 6 9 7 9-7M3 18l6-6m12 6-6-6\"/>",
+  "packaging-technology": "<path d=\"m4 7 8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4m-8 4v10\"/>",
+  "quality-regulatory": "<rect x=\"6\" y=\"4\" width=\"13\" height=\"17\" rx=\"1\"/><path d=\"M9 4V3h7v1M9 10l1 1 2-2m-3 7 1 1 2-2M14 10h2m-2 6h2\"/>",
+  "rd-formulation": "<path d=\"M12 3a3 3 0 1 0 0 6 3 3 0 1 0 0-6 M5 15a3 3 0 1 0 0 6 3 3 0 1 0 0-6 M19 15a3 3 0 1 0 0 6 3 3 0 1 0 0-6 M10.5 8.6l-4 7 M13.5 8.6l4 7 M8 18h8\"/>",
+  "reference": "<path d=\"M4 5h5q3 0 3 3 0-3 3-3h5v14h-5q-3 0-3 2-1-2-3-2H4zM12 8v13\"/>",
+  "safety-regulatory": "<path d=\"M12 3 20 6v6c0 4-4 7-8 9-4-2-8-5-8-9V6ZM8 12l3 3 5-6\"/>",
+  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.3 15.3 5 5\"/>",
+  "share": "<path d=\"M12 15V3m-5 5 5-5 5 5M8 11H5v10h14V11h-3\"/>",
+  "skin-hair-scalp": "<path d=\"M3 6q4-3 9 0t9 0M3 11q4-3 9 0t9 0M3 16q4-3 9 0t9 0M3 21h18\"/>",
+  "sponsored-content": "<path d=\"M6 3h8l4 4v14H6zM14 3v5h4M9 11h6v3H9zM9 17h6\"/>",
+  "sponsored-lab-profile": "<rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"1\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/><path d=\"M8 16a4 4 0 0 1 8 0M8 18h8\"/>",
+  "stability-packaging": "<path d=\"M8 3h8v4H8zM9 7v3l-3 3v8h12v-8l-3-3V7M6 15h12\"/>",
+  "topic-advertising": "<rect x=\"4\" y=\"4\" width=\"6\" height=\"6\" rx=\".5\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\" rx=\".5\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\" rx=\".5\"/><rect x=\"14\" y=\"14\" width=\"6\" height=\"6\" rx=\".5\" fill=\"currentColor\" stroke=\"none\"/>",
+};
